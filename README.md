@@ -9,6 +9,8 @@ const { load } = require("@identixia/facesdk-native");
 const sdk = load({ sdkRoot: "/path/to/identixia-facesdk" });
 ```
 
+The package includes native addons for Windows x64, Linux x86_64, and macOS arm64. Point `sdkRoot` at the SDK folder that contains `lib/<platform>/`.
+
 ## Models, license, and grant
 
 This package does not contain models. Download the edition you licensed:
