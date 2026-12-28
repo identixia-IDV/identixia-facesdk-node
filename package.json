@@ -1,6 +1,6 @@
 {
   "name": "@identixia/facesdk-native",
-  "version": "2.0.2",
+  "version": "2.0.3",
   "description": "Identixia FaceSDK native Node.js binding for servers and desktops.",
   "main": "index.js",
   "gypfile": false,

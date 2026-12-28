@@ -1,7 +1,7 @@
 # Identixia FaceSDK for Node.js
 
 ```bash
-npm install @identixia/facesdk-native@2.0.2
+npm install @identixia/facesdk-native@2.0.3
 ```
 
 ```js
@@ -16,7 +16,7 @@ The package includes native addons for Windows x64, Linux x86_64, and macOS arm6
 This package does not contain models. Download the edition you licensed:
 
 ```
-https://downloads.identixia.com/facesdk/2.0.1/models/
+https://downloads.identixia.com/facesdk/2.0.3/models/
 ```
 
 Ship `catalog.ixm`, the model files, `license.txt`, and `grant.json` with the app or server.
