@@ -1,7 +1,7 @@
 # Identixia FaceSDK for Node.js
 
 ```bash
-npm install @identixia/facesdk-native
+npm install @identixia/facesdk-native@2.0.2
 ```
 
 ```js
