@@ -1,0 +1,29 @@
+{
+  "name": "@identixia/facesdk-native",
+  "version": "2.0.1",
+  "description": "Identixia FaceSDK native Node.js binding for servers and desktops.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "facesdk_api.js",
+    "binding.cc",
+    "identixia_face.h",
+    "macos-arm64",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "homepage": "https://identixia.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/identixia-IDV/identixia-facesdk-node.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "identixia",
+    "face recognition",
+    "liveness detection"
+  ]
+}
