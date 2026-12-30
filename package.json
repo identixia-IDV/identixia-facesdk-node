@@ -1,6 +1,6 @@
 {
   "name": "@identixia/facesdk-native",
-  "version": "2.0.3",
+  "version": "2.0.4",
   "description": "Identixia FaceSDK native Node.js binding for servers and desktops.",
   "main": "index.js",
   "gypfile": false,
@@ -11,7 +11,8 @@
     "windows-x64",
     "linux-x86_64",
     "README.md",
-    "LICENSE.txt"
+    "LICENSE.txt",
+    "NOTICE"
   ],
   "license": "SEE LICENSE IN LICENSE.txt",
   "homepage": "https://identixia.com",

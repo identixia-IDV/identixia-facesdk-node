@@ -100,8 +100,16 @@ napi_value Open(napi_env env, napi_callback_info info) {
     ix_face_ctx *ctx = nullptr;
     ix_face_result *result = nullptr;
     int32_t status = ix_face_create(&call.req, &ctx, &result);
-    if (result) ix_face_result_release(result);
-    if (status != IX_FACE_OK || !ctx) return fail(env, "open failed");
+    std::string reason;
+    if (result) {
+        ix_face_bytes json = ix_face_result_json(result);
+        if (json.ptr) reason.assign(reinterpret_cast<const char *>(json.ptr), json.len);
+        ix_face_result_release(result);
+    }
+    if (status != IX_FACE_OK || !ctx) {
+        const std::string message = "open failed (status " + std::to_string(status) + ")" + (reason.empty() ? "" : ": " + reason);
+        return fail(env, message.c_str());
+    }
     napi_value out;
     napi_create_bigint_uint64(env, reinterpret_cast<uint64_t>(ctx), &out);
     return out;
