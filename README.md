@@ -1,5 +1,10 @@
 # Identixia FaceSDK for Node.js
 
+Native Node.js SDK for face recognition, liveness detection, and biometric verification in server and desktop apps.
+
+<!-- identixia-sample-links -->
+See the [Identixia Face SDK sample apps](https://github.com/identixia-IDV/identixia-face-samples) for platform examples and [release downloads](https://github.com/identixia-IDV/identixia-face-samples/releases).
+
 ```bash
 npm install @identixia/facesdk-native@2.0.4
 ```
